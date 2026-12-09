@@ -29,6 +29,23 @@ Publish the website in the given URL.
 Figma
 
 # CODE:
+<div style="width: 100%; height: 100%; position: relative; background: #F8E113">
+    <div style="width: 190px; height: 48px; left: 92px; top: 320px; position: absolute; background: #F90C0C; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25) inset"></div>
+    <div style="width: 170px; height: 48px; left: 103px; top: 320px; position: absolute; color: #09D3FF; font-size: 32px; font-family: Inter; font-weight: 700; word-wrap: break-word">REGISTER</div>
+</div>
+
+// REGISTER
+color: #09D3FF;
+font-size: 32px;
+font-family: Inter;
+font-weight: 700;
+word-wrap: break-word
+
+<div style="width: 100%; height: 100%; position: relative; background: #F40EF9"></div>
+
+
 # OUTPUT:
+<img width="1672" height="941" alt="Saveetha Sports Day App Screens" src="https://github.com/user-attachments/assets/71f23601-db74-4820-be5a-09278bc860f3" />
+
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
